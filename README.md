@@ -1,6 +1,8 @@
 # advent-of-code
 ## Description
+<p>
 This repository stores my source codes to solve the various editions of the Advent Of Code : some are in python and some are in C++. The choice for the used programming language depends on what I have at hand when I solve the problem and/or the one that feels more "convenient" for the job.
+</p>
 
 Please keep in mind that unlike usual competitive programming platforms, Advent Of Code validates
 your puzzles answers if the expected value is supplied. There's no TLE(Time Limit Exceeded) possibility, so
